@@ -4,9 +4,9 @@
     "net11.0": {
       "Meziantou.Framework.Globbing": {
         "type": "Direct",
-        "requested": "[5.0.12, )",
-        "resolved": "5.0.12",
-        "contentHash": "9dqPOC8VhtZp9Ot7cM3+fbMPPngLIJKK6imJjX3AxDsBg9ebCmZiVBkxclvJ85Tq9UlgwPHKlU9J/+pO+DcV4A=="
+        "requested": "[5.0.13, )",
+        "resolved": "5.0.13",
+        "contentHash": "sa2djnFtP5Dgm0db5ux7c30INlvdSnuz5Gq55Soz/Td+phHaY5KfycfQrwdowYROL51ApyH1Ap2kL3bq3ifV1g=="
       },
       "Microsoft.DotNet.ILCompiler": {
         "type": "Direct",
@@ -54,36 +54,36 @@
       },
       "ModelContextProtocol": {
         "type": "Direct",
-        "requested": "[2.4.0, )",
-        "resolved": "2.4.0",
-        "contentHash": "3oMhK5W0G3H8+1SbMosV7meE6sKQfmzLKSNtjQ3dGZ+IJU5RomKTs/bKWHFyOJQNMWk//+iClQJfcMpHnwCFsg==",
+        "requested": "[2.4.1, )",
+        "resolved": "2.4.1",
+        "contentHash": "12asNu6jYqePI7hYq6JaH4NkUhaX4PCYRPEzCTI7wb70NR85wTSlsVqyJVZ1meXgRyrliricRro9p4+QN9srMQ==",
         "dependencies": {
-          "ModelContextProtocol.Core": "[2.4.0]"
+          "ModelContextProtocol.Core": "[2.4.1]"
         }
       },
       "ModelContextProtocol.AspNetCore": {
         "type": "Direct",
-        "requested": "[2.4.0, )",
-        "resolved": "2.4.0",
-        "contentHash": "qo04FrgNKc5obyjzqd8CTu1vofrxcbKnOFVzxQ1+b3G9SBluwRMT31NZTztegJ1QDri4Z/3jUe8UqaIc+2xmCw==",
+        "requested": "[2.4.1, )",
+        "resolved": "2.4.1",
+        "contentHash": "SS20clzKgS4bmKQi7J7dsYdZiVRjTSDafTR1Y8Fdlg4AQjcr5chCC6fNNMVsk/hdvoBsgTfZTvepMB1MjrydTA==",
         "dependencies": {
-          "ModelContextProtocol": "[2.4.0]"
+          "ModelContextProtocol": "[2.4.1]"
         }
       },
       "ModelContextProtocol.Extensions.Tasks": {
         "type": "Direct",
-        "requested": "[2.4.0, )",
-        "resolved": "2.4.0",
-        "contentHash": "bhALIakqqbYDU+tCInl3N9mFxyX2nLPE4r28mLNpKbE7J0PVDQLUOabxinK/dwhuyqp3tir5xT6IEHqpPPnV1g==",
+        "requested": "[2.4.1, )",
+        "resolved": "2.4.1",
+        "contentHash": "bEsz5Vxr3LjqqlciMIAHLsYvpWO1p7mUVIEHbd6on39zekixY6Wa2pCDAOswx6jV7npSP1XFgPd6NfL8kyc7Yg==",
         "dependencies": {
-          "ModelContextProtocol": "[2.4.0]"
+          "ModelContextProtocol": "[2.4.1]"
         }
       },
       "Ollama": {
         "type": "Direct",
-        "requested": "[1.15.2-dev.48, )",
-        "resolved": "1.15.2-dev.48",
-        "contentHash": "rYMFkTZttEWn0y5aSKqdyU2ejQw6TKYw9IKIZn8vK1OtxDWR++f471aFRZUomTlW4NLn8rICufcQj4C/kedFLw==",
+        "requested": "[1.15.2-dev.50, )",
+        "resolved": "1.15.2-dev.50",
+        "contentHash": "zE8Ghao1MuOboQNNggtR1IW95EN99VdA64IYGyJDjOwxvWEM1MduoXrVF2B7ACc1uEWG4FbYxFvqVxlN2RWDKw==",
         "dependencies": {
           "CSharpToJsonSchema": "3.10.6",
           "Microsoft.Extensions.AI.Abstractions": "11.0.1"
@@ -118,8 +118,8 @@
       },
       "ModelContextProtocol.Core": {
         "type": "Transitive",
-        "resolved": "2.4.0",
-        "contentHash": "q98pZMlcxhsh0LpGXcT2ow7sGNveCPhDlJT3zJ7Cz5nNyPmPkm8P57dUIUpzv1w6qWbdSZcR/Z+RbZtNYjEmXQ==",
+        "resolved": "2.4.1",
+        "contentHash": "wo7SzY5Ro6+YEPFpONnODZVz5rQQ/mKw0NziJr0iM6fvMpmbUAvlVBdK8DlXDeQS93YS3EmYCt4UueCxPSYzBg==",
         "dependencies": {
           "Microsoft.Extensions.AI.Abstractions": "10.11.0"
         }
