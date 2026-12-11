@@ -81,12 +81,12 @@
       },
       "Ollama": {
         "type": "Direct",
-        "requested": "[1.15.2-dev.50, )",
-        "resolved": "1.15.2-dev.50",
-        "contentHash": "zE8Ghao1MuOboQNNggtR1IW95EN99VdA64IYGyJDjOwxvWEM1MduoXrVF2B7ACc1uEWG4FbYxFvqVxlN2RWDKw==",
+        "requested": "[1.15.2-dev.52, )",
+        "resolved": "1.15.2-dev.52",
+        "contentHash": "b0tm4U7/5cgaUieUAr69abmMae2mhdWDO1WNqvaf6ugZ8EzA0JblGB02j/YjrYPI2yPFi/bQ5+rN2O7GYfOzow==",
         "dependencies": {
           "CSharpToJsonSchema": "3.10.6",
-          "Microsoft.Extensions.AI.Abstractions": "11.0.1"
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0"
         }
       },
       "OpenAI": {
