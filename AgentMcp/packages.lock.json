@@ -54,39 +54,39 @@
       },
       "ModelContextProtocol": {
         "type": "Direct",
-        "requested": "[2.4.1, )",
-        "resolved": "2.4.1",
-        "contentHash": "12asNu6jYqePI7hYq6JaH4NkUhaX4PCYRPEzCTI7wb70NR85wTSlsVqyJVZ1meXgRyrliricRro9p4+QN9srMQ==",
+        "requested": "[2.5.0, )",
+        "resolved": "2.5.0",
+        "contentHash": "hydlspxh+1M1DcSS0Ayag6XP2/91zi9dHvhlahilul0U1tRIsDGVHQeTappiY8+c+ICPBWha8k85nwCbKwGH7Q==",
         "dependencies": {
-          "ModelContextProtocol.Core": "[2.4.1]"
+          "ModelContextProtocol.Core": "[2.5.0]"
         }
       },
       "ModelContextProtocol.AspNetCore": {
         "type": "Direct",
-        "requested": "[2.4.1, )",
-        "resolved": "2.4.1",
-        "contentHash": "SS20clzKgS4bmKQi7J7dsYdZiVRjTSDafTR1Y8Fdlg4AQjcr5chCC6fNNMVsk/hdvoBsgTfZTvepMB1MjrydTA==",
+        "requested": "[2.5.0, )",
+        "resolved": "2.5.0",
+        "contentHash": "lRyNbh5CJ4Emyr8ddaAQQKIxnclpg+troV4+HRfwTpxhbBPwKJl8jLgT3RYX4tbFkJayQyz8+Pn/ComoBwtKuA==",
         "dependencies": {
-          "ModelContextProtocol": "[2.4.1]"
+          "ModelContextProtocol": "[2.5.0]"
         }
       },
       "ModelContextProtocol.Extensions.Tasks": {
         "type": "Direct",
-        "requested": "[2.4.1, )",
-        "resolved": "2.4.1",
-        "contentHash": "bEsz5Vxr3LjqqlciMIAHLsYvpWO1p7mUVIEHbd6on39zekixY6Wa2pCDAOswx6jV7npSP1XFgPd6NfL8kyc7Yg==",
+        "requested": "[2.5.0, )",
+        "resolved": "2.5.0",
+        "contentHash": "KYXilK759Y9R7nGmr3XfFIc74zdbntDc0JBvyB/tAtA9ZNMB+D2x4YQbUkMOFY+PVwfCU6dPIPTIFCh1hzHz5g==",
         "dependencies": {
-          "ModelContextProtocol": "[2.4.1]"
+          "ModelContextProtocol": "[2.5.0]"
         }
       },
       "Ollama": {
         "type": "Direct",
-        "requested": "[1.15.2-dev.50, )",
-        "resolved": "1.15.2-dev.50",
-        "contentHash": "zE8Ghao1MuOboQNNggtR1IW95EN99VdA64IYGyJDjOwxvWEM1MduoXrVF2B7ACc1uEWG4FbYxFvqVxlN2RWDKw==",
+        "requested": "[1.15.2-dev.54, )",
+        "resolved": "1.15.2-dev.54",
+        "contentHash": "jyCI6xnirj9yuBlRzAgi9TOzpXAp8Ipj0twQ3o1hD7KjBRgXczdu1rTMIXWh73T1JqUsdg4yFVdy33JdhMkxuA==",
         "dependencies": {
           "CSharpToJsonSchema": "3.10.6",
-          "Microsoft.Extensions.AI.Abstractions": "11.0.1"
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0"
         }
       },
       "OpenAI": {
@@ -118,10 +118,10 @@
       },
       "ModelContextProtocol.Core": {
         "type": "Transitive",
-        "resolved": "2.4.1",
-        "contentHash": "wo7SzY5Ro6+YEPFpONnODZVz5rQQ/mKw0NziJr0iM6fvMpmbUAvlVBdK8DlXDeQS93YS3EmYCt4UueCxPSYzBg==",
+        "resolved": "2.5.0",
+        "contentHash": "GoiMvkmhSmjaE8ZpxbVjCXvtbPV7iR8bqmNZ+GwtGA9t17MXzXv2lEsy6BW1JhivkXFAJYhJ5Ph8cd+rc11FTw==",
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.11.0"
+          "Microsoft.Extensions.AI.Abstractions": "11.1.0"
         }
       },
       "System.ClientModel": {
